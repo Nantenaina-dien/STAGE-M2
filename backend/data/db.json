@@ -1,0 +1,297 @@
+{
+  "users": [
+    {
+      "id": "usr-admin",
+      "name": "Administrateur MIRAY",
+      "email": "admin@miray.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "usr-client",
+      "name": "Nantenaina Raak",
+      "email": "client@miray.com",
+      "password": "client123",
+      "role": "client"
+    },
+    {
+      "name": "jean de dieu",
+      "email": "nantenaina@gmail.com",
+      "password": "nantenaina123",
+      "role": "client",
+      "id": "usr-1781512307256"
+    },
+    {
+      "name": "matha",
+      "email": "mataa@gmail.com",
+      "password": "nantenaina123",
+      "role": "client",
+      "id": "usr-1781513207644"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-1",
+      "name": "Informatique & Électronique",
+      "icon": "laptop"
+    },
+    {
+      "id": "cat-2",
+      "name": "Mode & Vêtements",
+      "icon": "shirt"
+    },
+    {
+      "id": "cat-3",
+      "name": "Maison & Décoration",
+      "icon": "home"
+    },
+    {
+      "id": "cat-4",
+      "name": "Épicerie Fine",
+      "icon": "utensils"
+    },
+    {
+      "id": "cat-5",
+      "name": "Artisanat Local",
+      "icon": "palette"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "name": "PC Portable Miray Ultra-Book",
+      "description": "Écran 15.6 FHD, Processeur Intel i7, 16Go RAM, 512Go SSD. Ultra-fin et léger pour le travail.",
+      "price": 1800000,
+      "stock": 7,
+      "categoryId": "cat-1",
+      "image": "https://images.unsplash.com/photo-1496181130204-7552cc14b1e0?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "prod-2",
+      "name": "Smartphone M-Phone Pro",
+      "description": "Écran Super AMOLED 120Hz, triple capteur photo 64MP, autonomie de 2 jours. 128Go stockage.",
+      "price": 950000,
+      "stock": 14,
+      "categoryId": "cat-1",
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "prod-3",
+      "name": "Écouteurs Sans Fil Neon-Buds",
+      "description": "Réduction active du bruit, résistants à l'eau IPX5, autonomie 24h avec le boîtier de charge.",
+      "price": 120000,
+      "stock": 2,
+      "categoryId": "cat-1",
+      "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "prod-4",
+      "name": "T-shirt Coton MIRAY Classic",
+      "description": "100% coton biologique, tissu épais et respirant, coupe moderne unisexe.",
+      "price": 25000,
+      "stock": 29,
+      "categoryId": "cat-2",
+      "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "prod-5",
+      "name": "Veste en cuir Vintage",
+      "description": "Cuir véritable sélectionné, doublure satinée, coupe motard vintage. Fait main.",
+      "price": 180000,
+      "stock": 3,
+      "categoryId": "cat-2",
+      "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "prod-6",
+      "name": "Lampe Connectée Glass-Glow",
+      "description": "Lampe de chevet tactile RGB avec connexion Wi-Fi et contrôle par application mobile.",
+      "price": 85000,
+      "stock": 10,
+      "categoryId": "cat-3",
+      "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "prod-7",
+      "name": "Set de Canapés Modernes",
+      "description": "Canapé d'angle convertible 3 places, tissu anti-tache ultra-confortable, piètement chêne.",
+      "price": 1200000,
+      "stock": 1,
+      "categoryId": "cat-3",
+      "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "prod-8",
+      "name": "Chocolat Fin Mora Mora 85%",
+      "description": "Chocolat noir grand cru de Madagascar, notes fruitées et équilibrées, fèves équitables.",
+      "price": 12000,
+      "stock": 48,
+      "categoryId": "cat-4",
+      "image": "https://images.unsplash.com/photo-1549007994-cb92ca714503?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "prod-9",
+      "name": "Miel Sauvage de Manakara",
+      "description": "Miel d'eucalyptus 100% pur et naturel de la forêt de Manakara, texture onctueuse.",
+      "price": 28000,
+      "stock": 23,
+      "categoryId": "cat-4",
+      "image": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "prod-10",
+      "name": "Panier tressé en Rabane",
+      "description": "Panier traditionnel tressé à la main à Antsirabe, résistant et idéal pour les courses.",
+      "price": 15000,
+      "stock": 39,
+      "categoryId": "cat-5",
+      "image": "https://images.unsplash.com/photo-1544816155-12df9643f363?w=500&auto=format&fit=crop&q=60"
+    }
+  ],
+  "orders": [
+    {
+      "userId": "usr-1781513207644",
+      "userName": "matha",
+      "items": [
+        {
+          "productId": "prod-1",
+          "name": "PC Portable Miray Ultra-Book",
+          "price": 1800000,
+          "quantity": 1
+        },
+        {
+          "productId": "prod-2",
+          "name": "Smartphone M-Phone Pro",
+          "price": 950000,
+          "quantity": 1
+        },
+        {
+          "productId": "prod-7",
+          "name": "Set de Canapés Modernes",
+          "price": 1200000,
+          "quantity": 1
+        },
+        {
+          "productId": "prod-8",
+          "name": "Chocolat Fin Mora Mora 85%",
+          "price": 12000,
+          "quantity": 1
+        },
+        {
+          "productId": "prod-6",
+          "name": "Lampe Connectée Glass-Glow",
+          "price": 85000,
+          "quantity": 1
+        },
+        {
+          "productId": "prod-10",
+          "name": "Panier tressé en Rabane",
+          "price": 15000,
+          "quantity": 1
+        },
+        {
+          "productId": "prod-9",
+          "name": "Miel Sauvage de Manakara",
+          "price": 28000,
+          "quantity": 1
+        }
+      ],
+      "total": 4090000,
+      "paymentMethod": "Mvola",
+      "operatorNumber": "0347212001",
+      "status": "paid",
+      "id": "ord-1004",
+      "date": "2026-06-15T08:47:43.634Z"
+    },
+    {
+      "userId": "usr-1781512307256",
+      "userName": "jean de dieu",
+      "items": [
+        {
+          "productId": "prod-5",
+          "name": "Veste en cuir Vintage",
+          "price": 180000,
+          "quantity": 1
+        },
+        {
+          "productId": "prod-4",
+          "name": "T-shirt Coton MIRAY Classic",
+          "price": 25000,
+          "quantity": 1
+        },
+        {
+          "productId": "prod-6",
+          "name": "Lampe Connectée Glass-Glow",
+          "price": 85000,
+          "quantity": 1
+        },
+        {
+          "productId": "prod-7",
+          "name": "Set de Canapés Modernes",
+          "price": 1200000,
+          "quantity": 1
+        },
+        {
+          "productId": "prod-8",
+          "name": "Chocolat Fin Mora Mora 85%",
+          "price": 12000,
+          "quantity": 1
+        },
+        {
+          "productId": "prod-9",
+          "name": "Miel Sauvage de Manakara",
+          "price": 28000,
+          "quantity": 1
+        }
+      ],
+      "total": 1530000,
+      "paymentMethod": "Mvola",
+      "operatorNumber": "0347212001",
+      "status": "paid",
+      "id": "ord-1003",
+      "date": "2026-06-15T08:34:29.559Z"
+    },
+    {
+      "id": "ord-1001",
+      "userId": "usr-client",
+      "userName": "Nantenaina Raak",
+      "date": "2026-06-14T12:30:00.000Z",
+      "items": [
+        {
+          "productId": "prod-1",
+          "name": "PC Portable Miray Ultra-Book",
+          "price": 1800000,
+          "quantity": 1
+        },
+        {
+          "productId": "prod-8",
+          "name": "Chocolat Fin Mora Mora 85%",
+          "price": 12000,
+          "quantity": 2
+        }
+      ],
+      "total": 1824000,
+      "status": "delivered",
+      "paymentMethod": "Mvola",
+      "operatorNumber": "0341122233"
+    },
+    {
+      "id": "ord-1002",
+      "userId": "usr-client",
+      "userName": "Nantenaina Raak",
+      "date": "2026-06-15T06:15:00.000Z",
+      "items": [
+        {
+          "productId": "prod-3",
+          "name": "Écouteurs Sans Fil Neon-Buds",
+          "price": 120000,
+          "quantity": 1
+        }
+      ],
+      "total": 120000,
+      "status": "paid",
+      "paymentMethod": "Orange Money",
+      "operatorNumber": "0324455566"
+    }
+  ]
+}
